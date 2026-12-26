@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Movement
+  m_Controller: {fileID: 9100000, guid: 100b1b9b24cfd9843b31e9e5394d40fa, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 36587ea7f957a69478db61873b27e781, type: 3}
+    m_OverrideClip: {fileID: 7400000, guid: ffa631c6111822b448f4fe11054cdef4, type: 2}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: f3232b55e576efb4d937034bc7dc6da8, type: 3}
+    m_OverrideClip: {fileID: 7400000, guid: 42268b8530b14d1478b8128cded9dde2, type: 2}
